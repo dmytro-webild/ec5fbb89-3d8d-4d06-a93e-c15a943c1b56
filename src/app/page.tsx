@@ -46,18 +46,18 @@ export default function LandingPage() {
       title="Caballero De La Rubia"
       description="Objets artisanaux uniques pour sublimer votre intérieur. Découvrez notre sélection d'accessoires bohèmes et ethniques façonnés à la main."
       leftCarouselItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626691.jpg", imageAlt: "Artisanal boutique interior" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg", imageAlt: "Artisan craft workshop" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg", imageAlt: "Handmade jewelry display" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg", imageAlt: "Ethnic pottery collection" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626639.jpg", imageAlt: "Artisanal decor setting" }
+        { imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626691.jpg?_wi=1", imageAlt: "Artisanal boutique interior" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg?_wi=1", imageAlt: "Artisan craft workshop" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg?_wi=1", imageAlt: "Handmade jewelry display" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg?_wi=1", imageAlt: "Ethnic pottery collection" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626639.jpg?_wi=1", imageAlt: "Artisanal decor setting" }
       ]}
       rightCarouselItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg", imageAlt: "Handmade jewelry detail" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg", imageAlt: "Ethnic decoration object" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-making-ribbon_23-2148876444.jpg", imageAlt: "Personalized gift box" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626691.jpg", imageAlt: "Bohemian boutique interior" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg", imageAlt: "Natural material craft" }
+        { imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg?_wi=2", imageAlt: "Handmade jewelry detail" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg?_wi=2", imageAlt: "Ethnic decoration object" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-making-ribbon_23-2148876444.jpg?_wi=1", imageAlt: "Personalized gift box" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626691.jpg?_wi=2", imageAlt: "Bohemian boutique interior" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg?_wi=2", imageAlt: "Natural material craft" }
       ]}
       buttons={[{ text: "Demander un devis", href: "#contact" }]}
       avatars={[
@@ -84,7 +84,7 @@ export default function LandingPage() {
       title="L'Artisanat au cœur de notre passion"
       description="Yolanda Caballero De La Rubia vous accueille dans son univers dédié à l'authenticité. Passionnée par l'artisanat du monde, chaque pièce est sélectionnée avec une attention rigoureuse pour sa qualité et son histoire."
       metrics={[{ value: "100%", title: "Objets Artisanaux" }, { value: "Unique", title: "Sélection" }]}
-      imageSrc="http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg?_wi=3"
       imageAlt="Yolanda Caballero De La Rubia portrait"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -96,10 +96,10 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       features={[
-        { title: "Bijoux artisanaux", description: "Créations uniques alliant tradition et modernité.", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg", buttonIcon: Sparkles },
-        { title: "Décoration ethnique", description: "Objets apportant chaleur et âme à vos espaces.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg", buttonIcon: Sparkles },
-        { title: "Cadeaux personnalisés", description: "Trouvez le cadeau idéal, chargé d'histoire.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-making-ribbon_23-2148876444.jpg", buttonIcon: Sparkles },
-        { title: "Conseils en décoration", description: "Accompagnement pour sublimer vos intérieurs.", imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626639.jpg", buttonIcon: Sparkles },
+        { title: "Bijoux artisanaux", description: "Créations uniques alliant tradition et modernité.", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg?_wi=3", buttonIcon: Sparkles },
+        { title: "Décoration ethnique", description: "Objets apportant chaleur et âme à vos espaces.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg?_wi=3", buttonIcon: Sparkles },
+        { title: "Cadeaux personnalisés", description: "Trouvez le cadeau idéal, chargé d'histoire.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-making-ribbon_23-2148876444.jpg?_wi=2", buttonIcon: Sparkles },
+        { title: "Conseils en décoration", description: "Accompagnement pour sublimer vos intérieurs.", imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626639.jpg?_wi=2", buttonIcon: Sparkles },
       ]}
       title="Nos Services"
       description="Découvrez notre gamme de services artisanaux pensés pour votre intérieur."
