@@ -62,45 +62,45 @@ export default function LandingPage() {
       description="Objets artisanaux uniques pour sublimer votre intérieur. Découvrez notre sélection d'accessoires bohèmes et ethniques façonnés à la main."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626691.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626691.jpg?_wi=1",
           imageAlt: "Artisanal boutique interior",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg?_wi=1",
           imageAlt: "Artisan craft workshop",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg?_wi=1",
           imageAlt: "Handmade jewelry display",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg?_wi=1",
           imageAlt: "Ethnic pottery collection",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626639.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626639.jpg?_wi=1",
           imageAlt: "Artisanal decor setting",
         },
       ]}
       rightCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg?_wi=2",
           imageAlt: "Handmade jewelry detail",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg?_wi=2",
           imageAlt: "Ethnic decoration object",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-making-ribbon_23-2148876444.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-making-ribbon_23-2148876444.jpg?_wi=1",
           imageAlt: "Personalized gift box",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626691.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626691.jpg?_wi=2",
           imageAlt: "Bohemian boutique interior",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg?_wi=2",
           imageAlt: "Natural material craft",
         },
       ]}
@@ -173,7 +173,7 @@ export default function LandingPage() {
           title: "Sélection",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/woman-craftmaster-pottery-shop_1303-23735.jpg?_wi=3"
       imageAlt="Yolanda Caballero De La Rubia portrait"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -188,25 +188,25 @@ export default function LandingPage() {
         {
           title: "Bijoux artisanaux",
           description: "Créations uniques alliant tradition et modernité.",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-painting-pine-cones-christmas_23-2148719546.jpg?_wi=3",
           buttonIcon: "Sparkles",
         },
         {
           title: "Décoration ethnique",
           description: "Objets apportant chaleur et âme à vos espaces.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-modern-vases_23-2149646502.jpg?_wi=3",
           buttonIcon: "Sparkles",
         },
         {
           title: "Cadeaux personnalisés",
           description: "Trouvez le cadeau idéal, chargé d'histoire.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-making-ribbon_23-2148876444.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-making-ribbon_23-2148876444.jpg?_wi=2",
           buttonIcon: "Sparkles",
         },
         {
           title: "Conseils en décoration",
           description: "Accompagnement pour sublimer vos intérieurs.",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626639.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-building-her-own-dried-flowers-arrangement_23-2149626639.jpg?_wi=2",
           buttonIcon: "Sparkles",
         },
       ]}
